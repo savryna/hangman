@@ -1,9 +1,5 @@
-import { Helper } from './helper';
-
-export class BaseElement extends Helper {
+export class BaseElement {
   constructor(tag, cssClasses = [], attributes = {}, innerContent = '') {
-    super();
-
     this._elem = document.createElement(tag);
     this.addClasses(cssClasses);
     this.setAttributes(attributes);
@@ -45,9 +41,7 @@ export class BaseElement extends Helper {
   }
 
   setAttributes(atrs) {
-    Object.entries(atrs).forEach(([key, val]) =>
-      this._elem.setAttribute(key, val),
-    );
+    Object.entries(atrs).forEach(([key, val]) => this._elem.setAttribute(key, val));
   }
 
   getAttribute(atr) {
