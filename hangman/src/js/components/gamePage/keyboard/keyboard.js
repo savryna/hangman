@@ -1,4 +1,4 @@
-import { BaseElement } from '../../common/baseElem';
+import { BaseElement } from '../../../common/baseElem';
 import styles from './keyboard.module.css';
 
 export class Keyboard extends BaseElement {

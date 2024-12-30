@@ -1,5 +1,5 @@
 import { BaseElement } from '../../common/baseElem.js';
-import { Keyboard } from '../keyboard/keyboard.js';
+import { Keyboard } from '../gamePage/keyboard/keyboard.js';
 import styles from './root.module.css';
 
 export class Root extends BaseElement {
