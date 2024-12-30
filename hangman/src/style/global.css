@@ -1,1 +1,16 @@
+@import url('../../node_modules/modern-normalize/modern-normalize.css');
 
+body {
+  backdrop-filter: blur(3px);
+  background: url('../img/background.jpg');
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+button {
+  background-color: transparent;
+  border: none;
+  outline: none;
+  cursor: pointer;
+}
