@@ -1,1 +1,1 @@
-cd hangman npm test
+cd hangman npm test && npm run stylelint
