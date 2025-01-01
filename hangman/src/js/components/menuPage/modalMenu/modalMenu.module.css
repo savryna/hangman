@@ -64,9 +64,13 @@
   font-family: Vanity;
   font-size: 70px;
   color: white;
-  transition: 1s;
+  transition: 0.5s;
+  cursor: pointer;
 }
 
+.buttonPlay:hover {
+  transform: scale(120%);
+}
 .menuBorder {
   background: url('../../../../img/border1.svg');
   background-repeat: no-repeat;
@@ -77,4 +81,32 @@
   display: flex;
   justify-content: center;
   align-items: center;
+}
+
+.modalMenu::before,
+.modalMenu::after {
+  position: absolute;
+  content: '';
+  width: 0;
+  height: 0;
+  background-color: rgba(0, 0, 0, 0.281);
+  transition: width 0.5s ease-in-out, height 0.5s ease-in-out;
+}
+
+.modalMenu::before {
+  top: 0;
+  right: 0;
+  border-radius: 0 0 0 100%;
+}
+
+.modalMenu::after {
+  bottom: 0;
+  left: 0;
+  border-radius: 0 100% 0 0;
+}
+
+.modalMenu.hovered::before,
+.modalMenu.hovered::after {
+  width: 50%;
+  height: 30%;
 }

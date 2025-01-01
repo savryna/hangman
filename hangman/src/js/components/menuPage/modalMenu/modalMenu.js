@@ -6,14 +6,24 @@ export class ModalMenu extends BaseElement {
     super('dialog', [styles.modalMenu]);
 
     const title = new BaseElement('h1', [styles.title], {}, 'Hangman');
-    const button = new BaseElement('button', [styles.buttonPlay], {}, 'Play');
+    this.button = new BaseElement('button', [styles.buttonPlay], {}, 'Play');
     const menuBorder = new BaseElement('div', [styles.menuBorder]);
-    menuBorder.append(button);
+    menuBorder.append(this.button);
     this.append(title, menuBorder);
+    this.hoveredPlayButton();
   }
 
   showModal() {
     this.appendTo(document.body);
     this._elem.showModal();
+  }
+
+  hoveredPlayButton() {
+    this.button.addEventListener('mouseenter', () => {
+      this.controlClass(styles.hovered);
+    });
+    this.button.addEventListener('mouseleave', () => {
+      this.controlClass(styles.hovered, false);
+    });
   }
 }
