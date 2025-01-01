@@ -48,7 +48,7 @@ export class Keyboard extends BaseElement {
     const thirdRow = new BaseElement('div', [styles.keyboardRow]);
     const alphabet = Array.from(
       { length: Keyboard.ALPHABET.length },
-      (_, idx) => new BaseElement('button', [styles.keyBoardButton], {}, Keyboard.ALPHABET[idx])
+      (_, idx) => new BaseElement('button', [styles.keyBoardButton], {}, Keyboard.ALPHABET[idx]),
     );
     for (let i = 0; i < Keyboard.ALPHABET.length; i++) {
       if (i <= Keyboard.FIRST_END_IDX) {
