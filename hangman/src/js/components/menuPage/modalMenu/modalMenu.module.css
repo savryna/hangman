@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Aladin&family=Cinzel+Decorative:wght@400;700;900&family=Eagle+Lake&family=Macondo+Swash+Caps&display=swap');
+
+@font-face {
+  font-family: Astron;
+  src: url('../../../../fonts/Astron_Boy.otf');
+}
+
+/* @font-face {
+  font-family: Knuckle;
+} */
+
+@font-face {
+  font-family: Vanity;
+  src: url('../../../../fonts/vanity.light.otf'), url('../../../../fonts/vanity.light.ttf');
+}
+
+.modalMenu {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 20px;
+  border: none;
+  top: 0;
+  left: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+
+  background: url('../../../../img/menu.jpg');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  position: relative;
+}
+.modalMenu:focus-visible {
+  border: none;
+  outline: none;
+}
+
+.title {
+  font-family: Vanity;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 120px;
+  margin-bottom: 15px;
+  width: 100%;
+  text-align: center;
+  height: 150px;
+  vertical-align: middle;
+  color: white;
+}
+
+.buttonPlay {
+  width: min-content;
+  height: min-content;
+  padding: 30px 150px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 30px;
+  font-family: Vanity;
+  font-size: 70px;
+  color: white;
+  transition: 1s;
+}
+
+.menuBorder {
+  background: url('../../../../img/border1.svg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  min-width: 800px;
+  min-height: 510px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
