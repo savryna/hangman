@@ -56,7 +56,7 @@ export class BaseElement {
     this._elem.innerHTML = '';
   }
 
-  controlClass(style, option) {
+  toggleClass(style, option) {
     this._elem.classList.toggle(style, option);
   }
 

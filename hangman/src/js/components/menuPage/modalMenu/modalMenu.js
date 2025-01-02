@@ -23,20 +23,18 @@ export class ModalMenu extends BaseElement {
   closeModal() {
     this.closeAnimation();
     setTimeout(() => this._elem.close(), 1000);
-
-    // console.log('click');
   }
 
   closeAnimation() {
-    this.controlClass(styles.click);
+    this.toggleClass(styles.click);
   }
 
   hoveredPlayButton() {
     this.button.addEventListener('mouseenter', () => {
-      this.controlClass(styles.hovered);
+      this.toggleClass(styles.hovered);
     });
     this.button.addEventListener('mouseleave', () => {
-      this.controlClass(styles.hovered, false);
+      this.toggleClass(styles.hovered, false);
     });
   }
 }
