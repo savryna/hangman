@@ -32,7 +32,6 @@
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
-  z-index: 1;
 }
 
 .modalMenu:focus-visible {
@@ -93,7 +92,9 @@
   background-color: rgba(0 0 0 / 28.1%);
   transition:
     width 0.5s ease-in-out,
-    height 0.5s ease-in-out;
+    height 0.5s ease-in-out,
+    border-radius 0.8s ease-in-out,
+    background-color 0.8s ease-in-out;
 }
 
 .modalMenu::before {
@@ -112,4 +113,12 @@
 .modalMenu.hovered::after {
   width: 50%;
   height: 30%;
+}
+
+.modalMenu.click::before,
+.modalMenu.click::after {
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0 0 0 / 84.5%);
+  border-radius: 0;
 }

@@ -10,7 +10,7 @@ export class Root extends BaseElement {
     const keyboard = new Keyboard();
     const modal = new ModalMenu();
 
-    this.append(modal, keyboard);
+    this.append(keyboard);
   }
 
   init() {
