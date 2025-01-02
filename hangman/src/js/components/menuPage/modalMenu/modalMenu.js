@@ -13,11 +13,6 @@ export class ModalMenu extends BaseElement {
     this.hoveredPlayButton();
   }
 
-  showModal() {
-    this.appendTo(document.body);
-    this._elem.showModal();
-  }
-
   hoveredPlayButton() {
     this.button.addEventListener('mouseenter', () => {
       this.controlClass(styles.hovered);

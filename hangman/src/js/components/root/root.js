@@ -7,11 +7,10 @@ export class Root extends BaseElement {
   constructor() {
     super('div', [styles.root]);
 
-    this.keyboard = new Keyboard();
-    this.modal = new ModalMenu();
-    this.modal.showModal();
+    const keyboard = new Keyboard();
+    const modal = new ModalMenu();
 
-    this.append(this.keyboard);
+    this.append(modal, keyboard);
   }
 
   init() {
