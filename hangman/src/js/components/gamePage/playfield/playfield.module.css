@@ -1,0 +1,50 @@
+.playfield {
+  background: url('../../../../img/border-big.svg');
+  width: 85%;
+  aspect-ratio: 16 / 9;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+  padding: 90px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+}
+
+.leftBlock {
+  background: url('../../../../img/root-back-small.png');
+  max-width: 487px;
+  aspect-ratio: 3 / 3.5;
+  border-radius: 30px;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.rightBlock {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hangmanImg {
+  width: 60%;
+  margin-top: 30px;
+}
+
+.question {
+  font-size: 35px;
+}
+
+.answerWrapper {
+  font-size: 50px;
+  font-weight: 600;
+  letter-spacing: 40px;
+}

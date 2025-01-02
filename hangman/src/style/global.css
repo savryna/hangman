@@ -1,5 +1,16 @@
 @import url('../../node_modules/modern-normalize/modern-normalize.css');
 
+@font-face {
+  font-family: Vanity;
+  src: url('../../../../fonts/vanity.light.otf'), url('../../../../fonts/vanity.light.ttf');
+}
+
+body {
+  background-color: black;
+  font-family: Vanity, serif;
+  color: white;
+}
+
 button {
   background-color: transparent;
   border: none;

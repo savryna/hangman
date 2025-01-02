@@ -13,6 +13,11 @@ export class ModalMenu extends BaseElement {
     this.showModal();
     this.hoveredPlayButton();
     this.button.addEventListener('click', () => this.closeModal());
+    this.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape') {
+        event.preventDefault();
+      }
+    });
   }
 
   showModal() {

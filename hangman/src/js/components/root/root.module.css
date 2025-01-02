@@ -1,9 +1,11 @@
 .root {
   height: 100dvh;
-  margin: 0 auto;
-  backdrop-filter: blur(3px);
-  background: url('../../../img/background.jpg');
+  backdrop-filter: sepia(1%);
+  background: url('../../../img/root-back-big.png');
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
