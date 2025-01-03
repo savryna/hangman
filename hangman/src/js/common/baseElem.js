@@ -104,20 +104,20 @@ export class BaseElement {
 
   /**
    *
-   * @param {string} style CSS class to toggle
+   * @param {string} cssClass CSS class to toggle
    * @param {boolean} option if true - add CSS class, else - remove CSS class
    */
-  toggleClass(style, option) {
-    this._elem.classList.toggle(style, option);
+  toggleClass(cssClass, option) {
+    this._elem.classList.toggle(cssClass, option);
   }
 
   /**
    * Checks if element has specified CSS class
-   * @param {string} style
+   * @param {string} cssClass
    * @returns {boolean}
    */
-  hasClass(style) {
-    return this._elem.classList.contains(style);
+  hasClass(cssClass) {
+    return this._elem.classList.contains(cssClass);
   }
 
   /**
